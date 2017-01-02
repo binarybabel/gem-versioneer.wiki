@@ -6,7 +6,7 @@ Versioneer can automatically manage the build version of a Ruby Gem.
 * Untagged VCS changes will automatically increment the Gem version and include alpha/beta notations
 * No more "Bump version" or "Prepare for next release" VCS noise and hassle
 
-**Usage Example**
+**Sample Results**
 
 | Project State | `rake build` Output |
 | --- | --- |
