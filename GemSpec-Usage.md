@@ -1,4 +1,4 @@
-# Using Versioneer to manage GemSpec versions
+Versioneer can automatically manage the build version of a Ruby Gem.
 
 ## Features
 
