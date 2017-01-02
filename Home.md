@@ -1,4 +1,4 @@
-# Welcome to the Versioneer Wiki
+Welcome to the Versioneer Wiki
 
 ### Usage Examples
 
