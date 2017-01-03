@@ -47,7 +47,6 @@ If it does not, try `bundle gem example` from a clean directory to generate a re
 
 Edit `.versioneer.yml` to include
 ```
-environment: development
 prereleases:
   - alpha
   - beta
@@ -81,7 +80,11 @@ Rake::Task[:build].enhance [:versioneer] do
 end
 ```
 
-#### Done
+#### Done - Next Steps
 
-Use `rake build` or `rake install` as normal.  
-The Gem version will update automatically as you modify/commit changes to the source code.
+* Use `rake build` or `rake install` as normal to cut your gem.
+* The Gem version will update automatically as you modify/commit changes to the source code.
+* `versioneer status` will show you what the current build version is.
+* Tag major/minor releases before building to cut production gems:
+  * Patch-level releases can be tagged, **or alternatively...**
+  * Use `ENV=production rake build` to cut a patch-level gem release without tagging
