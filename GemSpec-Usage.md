@@ -25,7 +25,7 @@ NOTE: **_TheGemName_** in snippets should be replaced with the [classifed](http:
 ```
 spec.version = TheGemName::VERSION      # should already be there
 spec.files += ['version.lock']
-spec.add_runtime_dependency 'versioneer', '~> 0.2'
+spec.add_runtime_dependency 'versioneer'
 ```
 
 Your `spec.version` should refer to a module constant by default.  
