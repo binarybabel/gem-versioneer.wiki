@@ -61,11 +61,16 @@ Make sure everything is working
 Edit `lib/the_gem_name/version.rb` to include
 
 ```
-require 'versioneer'
-
 module TheGemName
-  VERSION = ::Versioneer::Config.new(::File.expand_path('../../../', __FILE__))
+  begin
+    require 'versioneer'
+    VERSION = ::Versioneer::Config.new(::File.expand_path('../../../', __FILE__))
+  rescue LoadError
+    VERSION = '0.0.0'
+  end
 end
+
+
 ```
 
 #### 5. Append to your `Rakefile`
