@@ -1,5 +1,3 @@
-# Versioneer Command-line
-
 Command line tools are available for build automation, version pinning, etc.
 
 They work out-of-the-box (without configuration) in any Git project, but will use a project's configuration file if present to control VCS and version bumping semantics.
